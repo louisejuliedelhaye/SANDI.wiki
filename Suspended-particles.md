@@ -37,7 +37,7 @@ In this part, the user can adapt the minimum and maximum values of the image his
 #### Background illumination
 The background illumination correction corresponds to the first part of to the “ImRec” function developed by Markussen (2016) and allows to homogeneize the background illumination in case some parts of the image are more illuminated than others. The size of the blocks (in mm) that are iterated over the image should be higher than the expected particle size.
 
-#### 1.2.4. Image reconstruction
+#### Image reconstruction
 The image reconstruction operation (corresponding to the second part of the “ImRec function of Markussen (2016)) performs morphological reconstruction on the image to enhance its features by selectively preserving or suppressing certain regions. The user can adjust the value to be substracted from the original image.
 
 #### Resampling
