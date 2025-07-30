@@ -25,25 +25,25 @@ By clicking on the 'Select JPG image(s)' button, the user is invited to select o
   *Figure 4. Demonstration of the windows when importing one or multiple image(s).*
 </div>
 
-### 1.2. Image enhancement
+### Image enhancement
 Several steps are necessary to improve the contour detection of the particles on the image by enhancing the original image. These steps, on the left side of the page, are essential to obtain accurate size and shape measurements, they are briefly introduced here but further developed in Delhaye et al. (in prep). As mentioned earlier, it is highly recommended to test the effects of different values for each of these parameters on the final contour detection before processing a batch of images as the ideal values proved to be very specific to each type of particle. This can be done interactively on the 'single image processing' page. 
 
-#### 1.2.1. Denoising
+#### Denoising
 Using the Non-Local Means Denoising (NLMD) method from OpenCV, the denoising function of the software is designed to reduce the noise on the image. This step is recommended to improve shape indicators measurements as different factors (e.g. camera settings, environmental conditions) create noise in the image that can affect measurements. The user can manually adjust the denoising filter strength which will define the intensity of the denoising operation.
 
-#### 1.2.2. Histogram stretching
+#### Histogram stretching
 In this part, the user can adapt the minimum and maximum values of the image histogram (which is visible on the 'single image processing' page) in order to enhance the contrasts on the image.
 
-#### 1.2.3. Background illumination
+#### Background illumination
 The background illumination correction corresponds to the first part of to the “ImRec” function developed by Markussen (2016) and allows to homogeneize the background illumination in case some parts of the image are more illuminated than others. The size of the blocks (in mm) that are iterated over the image should be higher than the expected particle size.
 
 #### 1.2.4. Image reconstruction
 The image reconstruction operation (corresponding to the second part of the “ImRec function of Markussen (2016)) performs morphological reconstruction on the image to enhance its features by selectively preserving or suppressing certain regions. The user can adjust the value to be substracted from the original image.
 
-#### 1.2.5. Resampling
+#### Resampling
 The image resampling function adjusts the spatial resolution of the image to the one chosen by the user (set to 1 µm by default) by linearly interpolating the intensities of the four neighboring pixels of the selected pixel in order to find its new value. We recommend using this option to ensure all shape indicators are confined within the expected 0-1 range.  
 
-### 1.3. Particle extraction
+### Particle extraction
 Once these image enhancement operations are done, the contours of the particles are automatically extracted using the Otsu threshold. It creates a binary image that separates the particles from the background. As did Markussen (2016), the particles touching the border of the image are automatically discarded. Contours of every detected particle are then extracted from the image using functions from the scikit-image library in python. Upon clicking on the "extract particles" button, the user will see all the contours detected on the image on the screen and by hoving over with the cursor, the contours of the selected particle will be displayed on the bottom right side of the window, and a yellow pop-up will show the different values measured by the algorithm for that particle (see Figure below). By inspecting the results, the user can detect any abnormal value that may indicate that other settings should be used for the image enhancement. By right-clicking on a particle (or dragging a rectangle over multiple particles), the user can choose to discard one (or multiple) particles from the measurements. The process can be reversed by right-clicking on the image and selecting the 'restore particle(s)' option from the menu. This option as well as the visualization of the contours are only available in the 'single image processing' page and not in the 'batch processing' page. 
 
 <div align="center">
@@ -52,11 +52,12 @@ Once these image enhancement operations are done, the contours of the particles 
   *Figure 5. Demonstration of the extracted contours and particles measurements.*
 </div>
 
-### 1.4. Particle measurements
+### Particle measurements
 For each extracted particle, the following measurements are computed:
 * Area (in pixels and in µm)
 * Equivalent spherical diameter (µm)
 * Major and minor axis lengths (µm)
+* Maximum Feret diameter (µm)
 * Perimeter (µm)
 * Euler number
 * Solidity
@@ -80,12 +81,12 @@ For a more detailed explanation, the user is invited to read Delhaye et al. (in 
   *Figure 6. Representation of the core particle measurements, on which the size and shape metrics are based.*
 </div>
 
-### 1.4. Statistics computation
+### Statistics computation
 The averages of each particle measurement for each image are calculated upon clicking on the 'compute image statistics' button, as well as the D10, D50 and D90. Results should be displayed in the console at the bottom of the window. The particles are grouped into 57 bins between 1 and 19144 µm based on their equivalent spherical diameter. 
 
 ***Note**: The minimum reliable equivalent spherical diameter that can be detected with our reference camera (PCam3, 3.21 µm resolution) is of 10 µm (7 coherent pixels).*
 
-### 1.5. Outputs
+### Outputs
 The software generates two CSV files (the mean statistics and PSD of each image and one CSV containing the measurements of each particle in the image) as well as vignettes for each particle extracted showing its detected contours on the original image. It also creates a figure containing the PSD and the mean shape descriptors.
 
 <div align="center">
