@@ -4,7 +4,7 @@
 - [Home](Home)
 - [How to install SANDI](How-to-install-SANDI)
 
-## Suspended particles
+## Particles
 - [Particles](Suspended-particles)
 
 ## Gravels
