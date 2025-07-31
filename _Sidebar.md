@@ -12,3 +12,4 @@
 
 ## References & Contributors
 - [References](References)
+- [Contributors](Contributors)
