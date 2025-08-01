@@ -1,4 +1,4 @@
-# 📚 SANDI Wiki
+# 📚 SANDI documentation
 
 - [Home](Home)
 
