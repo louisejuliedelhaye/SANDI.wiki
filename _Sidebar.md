@@ -4,7 +4,7 @@
 
 ## How to install & use SANDI
 - [How to install & run SANDI](How-to-install-&-run-SANDI)
-- [How to use SANDI for particles](Suspended-particles)
+- [How to use SANDI for particles](Particles)
 - [How to use SANDI for gravels](Gravels)
 
 ## Image enhancement
