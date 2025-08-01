@@ -4,7 +4,7 @@ This section explains how to use SANDI to process one or multiple image(s) conta
 By clicking on the 'Select image(s)' button, the user is invited to select one or multiples images to be processed. SANDI has been successfully tested on the following types of images:
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/dbc4be22-10d7-421f-965a-8ce8a5d2a210" width="300"> <img src="https://github.com/user-attachments/assets/8d958287-a94f-4730-93a9-d675e29b42c1" height="100"> <img src="https://github.com/user-attachments/assets/b5cb27c8-7baf-4a6a-9e6f-9850f264b4ed" width="300">
+  <img src="https://github.com/user-attachments/assets/dbc4be22-10d7-421f-965a-8ce8a5d2a210" width="300"> <img src="https://github.com/user-attachments/assets/8d958287-a94f-4730-93a9-d675e29b42c1" height="300"> <img src="https://github.com/user-attachments/assets/b5cb27c8-7baf-4a6a-9e6f-9850f264b4ed" height="300">
 
   *Examples of images.*
 </div>
