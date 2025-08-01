@@ -3,7 +3,7 @@
 - [Home](Home)
 
 ## How to install & use SANDI
-- [How to install, run & update SANDI](How-to-install-run-&-update-SANDI)
+- [How to install, run & update SANDI](How-to-install-,-run-&-update-SANDI)
 - [How to use SANDI for particles](How-to-process-particles)
 - [How to use SANDI for gravels](Gravels)
 
