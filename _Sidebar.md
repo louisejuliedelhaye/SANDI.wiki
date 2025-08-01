@@ -2,10 +2,10 @@
 
 - [Home](Home)
 
-## How to use & install SANDI
+## How to install & use SANDI
 - [How to install SANDI](How-to-install-SANDI)
-- [How to use SANDI for small particles](Suspended-particles)
-- [How to use SANDI for gravels or rocks](Gravels)
+- [How to use SANDI for particles](Suspended-particles)
+- [How to use SANDI for gravels](Gravels)
 
 ## Image enhancement
 - [Overview](Overview)
