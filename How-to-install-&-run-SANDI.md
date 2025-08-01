@@ -1,4 +1,4 @@
-## How to install SANDI
+### How to install SANDI
 
 There are three ways to install and use SANDI:
 1. *Users can choose to download the full code and run the ‘main’ file from GitHub*. This is the most up-to-date version, but it might still contain several bugs and errors and hasn't been approved for release yet.
@@ -13,7 +13,7 @@ There are three ways to install and use SANDI:
   conda env create -f environment_user.yml 
 </pre> 
 
-## How to run SANDI
+### How to run SANDI
 - open the miniconda/anaconda prompt and type the following lines **to run the package after installation**:
 
 <pre lang="markdown"> 
