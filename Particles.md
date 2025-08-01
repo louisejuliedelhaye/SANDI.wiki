@@ -1,16 +1,15 @@
 This section explains how to use SANDI to process one or multiple image(s) containing particles. The workflow is composed of [1] multiple options to enhance the image(s), [2] particle extraction and measurements, [3] image statistics computation and [4] outputs generation. The user can select the 'Single image processing' page to process one sample image and find the optimal settings for image enhancement and particle extraction and then process multiple images at once in the 'Batch processing' page.
 
-## Input image
-By clicking on the 'Select image(s)' button, the user is invited to select one or multiples images to be processed. SANDI has been successfully tested on the following types of images:
+## Type of image(s)
+SANDI works on any image on which particles are clearly visible on a dark or clear background, provided the user knows the pixel size in µm. Required image enhancement steps are specific for each type of image and particle. SANDI v0.1.6 has been successfully tested on the following types of images:
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/dbc4be22-10d7-421f-965a-8ce8a5d2a210" width="300"> <img src="https://github.com/user-attachments/assets/8d958287-a94f-4730-93a9-d675e29b42c1" height="200"> <img src="https://github.com/user-attachments/assets/b5cb27c8-7baf-4a6a-9e6f-9850f264b4ed" height="200">
+  <img src="https://github.com/user-attachments/assets/dbc4be22-10d7-421f-965a-8ce8a5d2a210" width="300" height="200"> <img src="https://github.com/user-attachments/assets/8d958287-a94f-4730-93a9-d675e29b42c1" height="200"> <img src="https://github.com/user-attachments/assets/b5cb27c8-7baf-4a6a-9e6f-9850f264b4ed" height="200">
 
-  *Examples of images.*
+  *Examples of images that have been successfully processed with SANDI v0.1.6.*
 </div>
 
-
-A pop-up should then appear allowing the user to insert the depth of field (in mm) and pixel size (in µm) of the image(s) to be imported. The default values are for the PCam3 developed by Herbst Environmental Science. When clicking on the 'ok' button of the pop-up, the user should see the image appearing on the main window (only in the 'single image processing' page) and its name, date and metadata should be written on the console below. Once the image is imported, the user has the possibility to measure a distance on the image by left-clicking and dragging a line. A double left click removes the measurement.
+By clicking on the 'Select image(s)' button, the user is invited to select one or multiples images to be processed. A pop-up should then appear allowing the user to insert the depth of field (in mm) and pixel size (in µm) of the image(s) to be imported. The default values are for the PCam3 developed by Herbst Environmental Science. When clicking on the 'ok' button of the pop-up, the user should see the image appearing on the main window (only in the 'single image processing' page) and its name, date and metadata should be written on the console below. Once the image is imported, the user has the possibility to measure a distance on the image by left-clicking and dragging a line. A double left click removes the measurement.
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/30da6287-8cd2-417e-8a44-afbf396fdc3b" width="400"> <img src="https://github.com/user-attachments/assets/4bb3afd1-2387-476b-bb01-096bf16bc6ba" width="400">
