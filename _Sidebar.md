@@ -15,6 +15,7 @@
 
 ## Particle measurements & outputs
 - [Size metrics](Size-metrics)
+- [Shape metrics](Shape-metrics)
 
 ## References & contributors
 - [References](References)
