@@ -14,7 +14,7 @@
 ## Particle extraction
 
 ## Particle measurements & outputs
-- [Size measurements](Size-measurements)
+- [Size metrics](Size-metrics)
 
 ## References & contributors
 - [References](References)
