@@ -23,6 +23,7 @@
 ## Particle measurements & outputs
 - [Size metrics](Size-metrics)
 - [Shape metrics](Shape-metrics)
+- [Density indicators](Density-indicators)
 
 ## References & contributors
 - [References](References)
