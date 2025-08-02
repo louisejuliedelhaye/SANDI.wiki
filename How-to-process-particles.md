@@ -44,35 +44,6 @@ Once these image enhancement operations are done, the contours of the particles 
   *Figure 5. Demonstration of the extracted contours and particles measurements.*
 </div>
 
-### Particle measurements
-For each extracted particle, the following measurements are computed:
-* Area (in pixels and in µm)
-* Equivalent spherical diameter (µm)
-* Major and minor axis lengths (µm)
-* Maximum Feret diameter (µm)
-* Perimeter (µm)
-* Euler number
-* Solidity
-* Form factor
-* Volume (µl)
-* Aspect ratio
-* Sphericity
-* Roundness
-* Extent
-* 2D fractal dimension (not yet in the executable)
-* 3D fractal dimension (not yet in the executable)
-* Mean pixel intensity (not yet in the executable)
-* Kurtosis of the pixels intensity (not yet in the executable)
-* Skewness of the pixels intensity (not yet in the exectuable)
-
-For a more detailed explanation, the user is invited to read Delhaye et al. (in prep.).
-
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/1489c22d-fb40-4d49-842a-eec280b16157" width="700">
-
-  *Figure 6. Representation of the core particle measurements, on which the size and shape metrics are based.*
-</div>
-
 ### Statistics computation
 The averages of each particle measurement for each image are calculated upon clicking on the 'compute image statistics' button, as well as the D10, D50 and D90. Results should be displayed in the console at the bottom of the window. The particles are grouped into 57 bins between 1 and 19144 µm based on their equivalent spherical diameter. 
 
