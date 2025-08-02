@@ -1,5 +1,9 @@
 The size measurements that are automatically computed after particle extraction are presented in the Table and Figure below. Most are automatically derived from the scikit-image regionprops function.
 
+<div align="center">
+  *Definition and equations of the size metrics.*
+</div>
+
 | Parameter   | Definition   | Equation   |
 |------------|----------------|:----------------:|
 | Equivalent spherical diameter (µm) | Calculated as the diameter of a circle that has the same area as the particle, useful to allow comparisons between shapes. | 2 x√(Area/π) |
