@@ -1,4 +1,4 @@
-The size measurements that are automatically computed after particle extraction are presented in the Table and Figure below.
+The size measurements that are automatically computed after particle extraction are presented in the Table and Figure below. Most are automatically derived from the scikit-image regionprops function.
 
 | Parameter   | Definition   | Equation   |
 |------------|----------------|:----------------:|
