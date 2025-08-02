@@ -4,10 +4,10 @@ SANDI is a free, open-source software designed for oceanography and sedimentolog
 
 ***Disclaimer**: This software is still under development, and it may therefore contain some errors or malfunctions.*
 
-***Collaboration**: Version 0.1.6 has only been tested on a few types of images, you can find some examples of those in the tests/sample-images folder. If you wish to test it on another type of image, don't hesitate to reach out as we would be happy to adapt the software accordingly. In the TODO document, you can see improvements planned for future versions, but any additional feedback or suggestion is welcome and appreciated, as we hope to make it a collaboratively improving tool.*
+***Collaboration**: Version 0.1.8 has only been tested on a few types of images, you can find some examples of those in the tests/sample-images folder. If you wish to test it on another type of image, don't hesitate to reach out as we would be happy to adapt the software accordingly. In the TODO document, you can see improvements planned for future versions, but any additional feedback or suggestion is welcome and appreciated, as we hope to make it a collaboratively improving tool.*
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/fd5d2d86-96b3-4a0a-9712-0b32c6f1bdd9">
+  <img src="https://github.com/user-attachments/assets/615de76d-c718-4495-9e36-1b95fb51153c">
 
-  *Homepage of SANDI v0.1.6. Artwork is from [Sophie Delhaye](https://sophiedelhaye.com).*
+  *Homepage of SANDI v0.1.8. Artwork is from [Sophie Delhaye](https://sophiedelhaye.com).*
 </div>
