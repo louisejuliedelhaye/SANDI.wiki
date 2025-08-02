@@ -16,6 +16,8 @@
 - [Resampling](Resampling)
 
 ## Particle extraction
+- [Contour erosion](Contour-erosion)
+- [Filling holes inside the particles](Filling-holes-inside-the-particles)
 
 ## Particle measurements & outputs
 - [Size metrics](Size-metrics)
