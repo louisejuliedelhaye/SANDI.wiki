@@ -17,7 +17,7 @@ The morphological indicators that are automatically computed after particle extr
 | 2D fractal dimension | The 2D fractal dimension is estimated as the ratio between the perimeter and the area. In opposition to all other shape indicators, its value is ~1 for a sphere and higher for more irregular shapes. | 2 x (log(P)/log⁡(A))  |
 | 3D fractal dimension | Derived from the 2D Fractal Dimension using a relationship developed by Lee and Kramer. | -1.63 * FD2D + 4.6  |
 
-
+ 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/fb86bf66-966d-49f7-95dc-f41451ae79d9">
 
