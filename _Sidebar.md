@@ -16,6 +16,7 @@
 - [Resampling](Resampling)
 
 ## Particle extraction
+- [Particles extraction and thresholding](Particles-extraction-and-thresholding)
 - [Eroding particles contours](Eroding-particles-contours)
 - [Filling holes inside the particles](Filling-holes-inside-the-particles)
 
