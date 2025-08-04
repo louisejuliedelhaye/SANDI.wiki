@@ -1,18 +1,4 @@
-SANDI can be used to extract particles from an image, with the condition that the pixel size (in µm) is known by the user.
-
-This section explains how to use SANDI to process one or multiple image(s) containing particles. The workflow is composed of 
-1. Multiple options to enhance the image(s), with the possibility for the user to select the best parameters for the imported image. 
-1. Particle extraction and measurements
-1. Image statistics computation
-1. Outputs generation. 
-
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/6eae6164-c30e-425f-ad74-471df029c3fe">
-
-  *Workflow of the image processing for particle extraction.*
-</div>
-
-The user can select the 'Single image processing' page to process one sample image and find the optimal settings for image enhancement and particle extraction and then process multiple images at once in the 'Batch processing' page.
+SANDI can be used to extract particles from an image. The user can select the 'Single image processing' page to process one sample image and find the optimal settings for image enhancement and particle extraction and then process multiple images at once in the 'Batch processing' page.
 
 ## Type of image(s)
 SANDI works on any image on which particles are clearly visible on a dark or clear background, provided the user knows the pixel size in µm. Required image enhancement steps are specific for each type of image and particle. SANDI v0.1.8 has been successfully tested on the following types of images:
@@ -29,6 +15,15 @@ By clicking on the 'Select image(s)' button, the user is invited to select one o
   <img src="https://github.com/user-attachments/assets/30da6287-8cd2-417e-8a44-afbf396fdc3b" width="400"> <img src="https://github.com/user-attachments/assets/4bb3afd1-2387-476b-bb01-096bf16bc6ba" width="400">
 
   *Demonstration of the windows when importing one or multiple image(s).*
+</div>
+
+## Workflow
+This section explains how to use SANDI to process one or multiple image(s) containing particles. The workflow is composed of (1) multiple options to enhance the image(s), with the possibility for the user to select the best parameters for the imported image, (2) particle extraction and measurements, (3) image statistics computation and (4) outputs generation. 
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/6eae6164-c30e-425f-ad74-471df029c3fe">
+
+  *Workflow of the image processing for particle extraction.*
 </div>
 
 ### Image enhancement
