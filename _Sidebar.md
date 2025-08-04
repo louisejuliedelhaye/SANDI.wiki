@@ -24,6 +24,7 @@
 - [Size metrics](Size-metrics)
 - [Shape metrics](Shape-metrics)
 - [Density indicators](Density-indicators)
+- [Vignettes & CSV](Vignettes-&-CSV)
 
 ## References & contributors
 - [References](References)
