@@ -1,6 +1,6 @@
 **Welcome to SANDI's documentation!**
 
-SANDI is a free, open-source software designed for oceanography and sedimentology. It can be used to extract particles from high-resolution underwater images (on a single image or on a batch) and to extract gravels (> 1 mm) from a laboratory image, in order to measure their size and shape and to compute some statistics.
+SANDI is a free, open-source software designed for oceanography and sedimentology. It can be used to extract particles from high-resolution underwater images (on a single image or on a batch) and to extract gravels (> 1 mm) from a laboratory image, in order to measure their size, shape and density. Using an image with known pixel size as input, and improving it with the different image enhancement options, particles are automatically extracted and measured, and statistics are calculated for each particle as well as for the entire image.
 
 ***Disclaimer**: This software is still under development, and it may therefore contain some errors or malfunctions. This version was only tested on Windows and use on other systems may generate some issues with the layout. We plan to improve that in the future.*
 
