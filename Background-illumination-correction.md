@@ -1,1 +1,3 @@
-This page is still under construction.
+**This page is still under construction.**
+
+The background illumination correction corresponds to the first part of to the “ImRec” function developed by Markussen (2016) and allows to homogeneize the background illumination in case some parts of the image are more illuminated than others. The size of the blocks (in mm) that are iterated over the image should be higher than the expected particle size.
