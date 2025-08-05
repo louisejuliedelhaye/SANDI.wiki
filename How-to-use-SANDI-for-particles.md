@@ -10,7 +10,7 @@ SANDI works on any image on which particles are clearly visible on a dark or cle
 </div>
 
 ## Workflow
-The workflow of the particle extraction is composed of (1) multiple options to enhance the image(s), with the possibility for the user to select the best parameters for the imported image(s), (2) particle extraction and measurements, (3) image statistics computation and (4) outputs generation. 
+The workflow of the particle extraction is composed of (1) multiple options to enhance the image(s), (2) particle extraction and measurements, (3) image statistics computation and (4) outputs generation. The workflow is represented in the Figure below.
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/6eae6164-c30e-425f-ad74-471df029c3fe">
