@@ -22,8 +22,7 @@ Using the **Non-Local Means Denoising (NLMD)** method from OpenCV, the denoising
 </div>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/61c4a969-c120-467b-b389-fc7fd8eff5d5">
+  <img src="https://github.com/user-attachments/assets/6ee8f485-67f2-430c-8e14-507b7cd4502e">
 
   *Schematics of the functioning of the NLM denoising function.*
 </div>
-
