@@ -66,3 +66,12 @@ The mean values of all particles within an image are then calculated upon clicki
 
 ### Step 5: Saving outputs
 The software generates two CSV files (the mean statistics and PSD of each image and one CSV containing the measurements of each particle in the image) as well as vignettes for each particle extracted showing its detected contours on the original image. It also creates a figure containing the PSD and the mean shape descriptors.
+
+## Batch processing
+The 'batch processing' page allows the user to import a set of images, to define the desired image enhancement values (left frame) and to start the processing on the entire batch by clicking on the 'process batch' button on the top right corner of the window (Figure 2, right). Three new folders (corrected images, statistics and vignettes) will automatically be created in the directory chosen by the user which will contain the output results of the processing (enhanced images, csv files, graphs, log and individual vignettes of each particle). During the processing, the console logs and details all the steps of the processing, the top graph shows the particle size distribution updated with each new image from the batch processed and the bottom right graph shows the mean shape parameters of all the particles extracted in the batch. 
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/f70eca70-a409-4269-ae77-91a134301218" width="900">
+
+  *Demonstration of the batch processing page.*
+</div>
