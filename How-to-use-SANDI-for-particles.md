@@ -1,7 +1,7 @@
 SANDI can be used to extract particles from one or a batch of image(s). We recommend the user to select the 'Single image processing' page to first process one sample image and find the optimal settings for image enhancement and particle extraction before processing multiple images at once in the 'Batch processing' page. The chosen parameters for image enhancement and particle extraction can have an impact on the number, size and shape of particles detected.
 
 ## Type of image(s)
-SANDI works on any image on which particles are clearly visible on a dark or clear background, provided the user knows the pixel size in µm. Required image enhancement steps are specific for each type of image and particle. SANDI v0.1.8 has been successfully tested on the following types of images:
+SANDI works on any image on which particles are clearly visible on a dark or clear background, provided the user knows the pixel size in µm. Required image enhancement steps are specific to each type of image and particle. SANDI v0.1.8 has been successfully tested on the following types of images:
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/dbc4be22-10d7-421f-965a-8ce8a5d2a210" width="300" height="200"> <img src="https://github.com/user-attachments/assets/8d958287-a94f-4730-93a9-d675e29b42c1" height="200"> <img src="https://github.com/user-attachments/assets/b5cb27c8-7baf-4a6a-9e6f-9850f264b4ed" height="200">
@@ -10,7 +10,7 @@ SANDI works on any image on which particles are clearly visible on a dark or cle
 </div>
 
 ## Workflow
-The workflow of the particle extraction is composed of (1) multiple options to enhance the image(s), (2) particle extraction and measurements, (3) image statistics computation and (4) outputs generation. The workflow is represented in the Figure below.
+The workflow of the particle extraction is represented in the Figure below and is composed of (1) multiple options to enhance the image(s), (2) particle extraction and measurements, (3) image statistics computation and (4) outputs generation. 
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/6eae6164-c30e-425f-ad74-471df029c3fe">
@@ -19,16 +19,30 @@ The workflow of the particle extraction is composed of (1) multiple options to e
 </div>
 
 ### Step 1: Importing an image 
-By clicking on the 'Select image(s)' button, the user is invited to select one or multiples images to be processed. A pop-up should then appear allowing the user to insert the depth of field (in mm) and pixel size (in µm) of the image(s) to be imported. The default values are for the PCam3 developed by Herbst Environmental Science. When clicking on the 'ok' button of the pop-up, the user should see the image appearing on the main window (*only in the 'single image processing' page*) and its name, date and metadata (if available) should be written on the console below. Once the image is imported, the user has the possibility to measure a distance on the image by left-clicking and dragging a line. A double left click removes the measurement.
+By clicking on the 'Select image(s)' button, the user is invited to select one or multiples images to be processed. A pop-up should then appear allowing the user to insert the depth of field (in mm) and pixel size (in µm) of the image(s) to be imported. The **depth of field** is the range of distance in which particles are in focus. In this code, it is used to calculate the sampling volume, on which is based the total volume concentration and volume concentration per bin. In case the depth of field is not known by the user, we recommend ignoring the calculated particle size distribution and replacing it, instead by a particle size distribution in counts. When clicking on the 'ok' button of the pop-up, the user should see the image appearing on the main window (*only in the 'single image processing' page*) and its name, date and metadata (if available) should be written on the console below. Once the image is imported, the user has the possibility to measure a distance on the image by left-clicking and dragging a line. A double left click removes the measurement.
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/30da6287-8cd2-417e-8a44-afbf396fdc3b" width="700"> <img src="https://github.com/user-attachments/assets/4bb3afd1-2387-476b-bb01-096bf16bc6ba" width="700">
+  <img src="https://github.com/user-attachments/assets/c7e8e81f-50bb-4cf9-8978-6222288ada76" width="800"> <img src="https://github.com/user-attachments/assets/a1f6ea3d-e62d-4162-b8a1-83297d4ab45a" width="800">
 
   *Demonstration of the windows when importing one or multiple image(s).*
 </div>
 
 ### Step 2: Image enhancement
-Several steps are necessary to improve the contour detection of the particles on the image by enhancing the original image. These steps, on the left side of the page, are essential to obtain accurate size and shape measurements, they are briefly introduced here but further developed in Delhaye et al. (in prep). As mentioned earlier, it is highly recommended to test the effects of different values for each of these parameters on the final contour detection before processing a batch of images as the ideal values proved to be very specific to each type of particle. This can be done interactively on the 'single image processing' page. 
+Several steps are necessary to improve the contour detection of the particles on the image by enhancing the original image. These steps, on the left side of the page, are essential to obtain accurate size and shape measurements, they are further described in the 'Image enhancement' section of this Wiki. As previously mentioned, it is highly recommended to test the effects of different values for each of these parameters on the final contour detection before processing a batch of images as the ideal values are very specific to each type of image and particle. This can be done interactively on the 'single image processing' page, on which it is possible to cancel an enhancement operation *(at the moment only immediately after it was performed)* by clicking on the curved arrow next to the button. The 'Apply' button stays green until the enhancement operation is finished, which might take some time depending on the resolution of the image.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/01e310fe-569c-43d0-b3ba-dcb4e4a4c0bc" width="800"> 
+
+  *Demonstration of the single image processing window for the image enhancement.*
+</div>
+
+The histogram of the image is automatically computed on the bottom left of the window to help the user select the optimal parameters for image enhancement. It can be expanded by clicking on the 'Expand plot' button.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/6b0fe700-235b-4fe8-aac2-fb4634045ccd" width="800"> 
+
+  *Demonstration of the histogram in the single image processing window.*
+</div>
 
 ### Step 3: Particle extraction
 Once these image enhancement operations are done, the contours of the particles are automatically extracted using the Otsu threshold. It creates a binary image that separates the particles from the background. As did Markussen (2016), the particles touching the border of the image are automatically discarded. Contours of every detected particle are then extracted from the image using functions from the scikit-image library in python. Upon clicking on the "extract particles" button, the user will see all the contours detected on the image on the screen and by hoving over with the cursor, the contours of the selected particle will be displayed on the bottom right side of the window, and a yellow pop-up will show the different values measured by the algorithm for that particle (see Figure below). By inspecting the results, the user can detect any abnormal value that may indicate that other settings should be used for the image enhancement. By right-clicking on a particle (or dragging a rectangle over multiple particles), the user can choose to discard one (or multiple) particles from the measurements. The process can be reversed by right-clicking on the image and selecting the 'restore particle(s)' option from the menu. This option as well as the visualization of the contours are only available in the 'single image processing' page and not in the 'batch processing' page. 
