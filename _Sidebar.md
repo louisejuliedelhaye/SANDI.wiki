@@ -8,7 +8,6 @@
 - [How to use SANDI for gravels](Gravels)
 
 ## Image enhancement
-- [Overview](Overview)
 - [Denoising](Denoising)
 - [Histogram stretching](Histogram-stretching)
 - [Background illumination correction](Background-illumination-correction)
