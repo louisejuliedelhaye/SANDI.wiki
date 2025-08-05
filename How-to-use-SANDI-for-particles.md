@@ -1,4 +1,4 @@
-SANDI can be used to extract particles from one or a batch of image(s). We recommend the user to select the 'Single image processing' page to first process one sample image and find the optimal settings for image enhancement and particle extraction and then process multiple images at once in the 'Batch processing' page.
+SANDI can be used to extract particles from one or a batch of image(s). We recommend the user to select the 'Single image processing' page to first process one sample image and find the optimal settings for image enhancement and particle extraction before processing multiple images at once in the 'Batch processing' page. The chosen parameters for image enhancement and particle extraction can have an impact on the number, size and shape of particles detected.
 
 ## Type of image(s)
 SANDI works on any image on which particles are clearly visible on a dark or clear background, provided the user knows the pixel size in µm. Required image enhancement steps are specific for each type of image and particle. SANDI v0.1.8 has been successfully tested on the following types of images:
