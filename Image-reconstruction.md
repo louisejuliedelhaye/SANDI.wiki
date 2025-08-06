@@ -1,5 +1,3 @@
-**This page is still under construction.**
-
 The image reconstruction operation (corresponding to the second part of the “ImRec function of Markussen (2016)) performs morphological reconstruction on the image to enhance its features by selectively preserving or suppressing certain regions. The user can adjust the **value to be substracted** from the original image.
 
 #### How does the image reconstruction work?
@@ -14,4 +12,13 @@ The image reconstruction operation (corresponding to the second part of the “I
   <img src="https://github.com/user-attachments/assets/0acb83b9-922b-4033-bc56-9b3c31b3d740">
 
   *Schematics of the functioning of the image reconstruction function.*
+</div>
+
+#### Effect of the image reconstruction on the image
+This operation preserves shapes and edges of bright (or very dark) objects while removing small and weak structures, and while filling gaps inside objects.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/495898ce-ed55-4109-87f5-c11cef37cfef">
+
+  *Effect of the image reconstruction on the original image.*
 </div>
