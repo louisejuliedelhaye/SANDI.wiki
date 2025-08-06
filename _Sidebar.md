@@ -10,7 +10,7 @@
 ## Image enhancement
 - [Denoising](Denoising)
 - [Histogram stretching](Histogram-stretching)
-- [Image reconstruction (in dev.)](Image-reconstruction)
+- [Image reconstruction](Image-reconstruction)
 - [Background illumination correction](Background-illumination-correction)
 - [Resampling (in dev.)](Resampling)
 
