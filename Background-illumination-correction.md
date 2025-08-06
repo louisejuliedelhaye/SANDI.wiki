@@ -11,3 +11,12 @@ The background illumination correction corresponds to the first part of to the â
 
   *Schematics of the functioning of the background illumination correction.*
 </div>
+
+#### Effect of the kernel size on the image
+The size of the kernel has an effect on the correction of the image illumination, as shown in the figure below. While the kernel size should be larger than the expected particle size, larger kernels will remove larger illumination patterns and smaller will remove finer illumination changes.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/0f3544b1-bbb5-449f-8103-d38ce8ad8488">
+
+  *Effect of the kernel size used for the background correction on the image.*
+</div>
