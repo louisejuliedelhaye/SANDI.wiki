@@ -26,3 +26,12 @@ Using the **Non-Local Means Denoising (NLMD)** method from OpenCV, the denoising
 
   *Schematics of the functioning of the NLM denoising function.*
 </div>
+
+#### Effect of denoising on the detection of the contours
+The strength of the denoising used has a considerable effect on how 'smooth' the detected contours of a particle will be. While the effect on the area is limited, the impact of the denoising on the perimeter is very strong, which will in turn affect the shape indices which use perimeter as an input parameter in their equation (for more details see the section on [shape metrics](Shape-metrics)).
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/fc9ab1a9-9ac5-4002-a863-50de8a017f58">
+
+  *Effect of the denoising filter strength (h value) on the detected contours of a sand particle.*
+</div>
