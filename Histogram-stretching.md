@@ -19,3 +19,13 @@ The histogram stretching function aims at enhancing the contrasts on the image. 
 
   *Schematics of the functioning of the histogram stretching function.*
 </div>
+
+#### Impact of the histogram stretching on the image
+In the figure below, different histogram stretching minimum and maximum values are presented to show the impact it has on the original image.
+
+<div align="center">
+   
+  <img src="https://github.com/user-attachments/assets/40f46eb4-2128-495b-af9c-027b87571e30">
+
+  *Effect of the histogram stretching on the original image.*
+</div>
