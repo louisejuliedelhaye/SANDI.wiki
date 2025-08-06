@@ -10,20 +10,20 @@
 ## Image enhancement
 - [Denoising](Denoising)
 - [Histogram stretching](Histogram-stretching)
-- [Image reconstruction](Image-reconstruction)
+- [Image reconstruction (in dev.)](Image-reconstruction)
 - [Background illumination correction](Background-illumination-correction)
 - [Resampling](Resampling)
 
 ## Particle extraction
-- [Particles extraction and thresholding](Particles-extraction-and-thresholding)
-- [Eroding particles contours](Eroding-particles-contours)
-- [Filling holes inside the particles](Filling-holes-inside-the-particles)
+- [Particles extraction and thresholding (in dev.)](Particles-extraction-and-thresholding)
+- [Eroding particles contours (in dev.)](Eroding-particles-contours)
+- [Filling holes inside the particles (in dev.)](Filling-holes-inside-the-particles)
 
 ## Particle measurements & outputs
 - [Size metrics](Size-metrics)
 - [Shape metrics](Shape-metrics)
-- [Density indicators](Density-indicators)
-- [Vignettes & CSV](Vignettes-&-CSV)
+- [Density indicators (in dev.)](Density-indicators)
+- [Vignettes & CSV (in dev.)](Vignettes-&-CSV)
 
 ## References & contributors
 - [References](References)
