@@ -10,8 +10,8 @@
 ## Image enhancement
 - [Denoising](Denoising)
 - [Histogram stretching](Histogram-stretching)
-- [Background illumination correction](Background-illumination-correction)
 - [Image reconstruction](Image-reconstruction)
+- [Background illumination correction](Background-illumination-correction)
 - [Resampling](Resampling)
 
 ## Particle extraction
