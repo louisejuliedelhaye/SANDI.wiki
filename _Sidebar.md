@@ -12,7 +12,7 @@
 - [Histogram stretching](Histogram-stretching)
 - [Background illumination correction](Background-illumination-correction)
 - [Image reconstruction](Image-reconstruction)
-- [Resampling (in dev.)](Resampling)
+- [Resampling](Resampling)
 
 ## Particle extraction
 - [Particles extraction and thresholding (in dev.)](Particles-extraction-and-thresholding)
