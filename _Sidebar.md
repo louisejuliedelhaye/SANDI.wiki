@@ -22,7 +22,7 @@
 ## Particle measurements & outputs
 - [Size metrics](Size-metrics)
 - [Shape metrics](Shape-metrics)
-- [Density indicators (in dev.)](Density-indicators)
+- [Density indicators](Density-indicators)
 - [Vignettes, graphs & CSV](Vignettes,-graphs-&-CSV)
 
 ## References & contributors
