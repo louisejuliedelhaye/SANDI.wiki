@@ -17,7 +17,7 @@
 ## Particle extraction
 - [Particles extraction and thresholding (in dev.)](Particles-extraction-and-thresholding)
 - [Eroding particles contours (in dev.)](Eroding-particles-contours)
-- [Filling holes inside the particles](Filling-holes-inside-the-particles)
+- [Filling holes inside particles](Filling-holes-inside-the-particles)
 
 ## Particle measurements & outputs
 - [Size metrics](Size-metrics)
