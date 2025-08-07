@@ -6,8 +6,8 @@ The density/intensity measurements that are automatically computed after particl
 
 </div>
 
-| Parameter   | Definition   | Equation   |
-|------------|----------------|:----------------:|
+| Parameter   | Definition   | 
+|------------|----------------|
 | Maximum intensity | Maximum pixel intensity within the particle's boundaries. |
 | Minimum intensity | Minimum pixel intensity within the particle's boundaries. | 
 | Mean intensity | Mean intensity of all the pixels within the particle's boundaries. | 
