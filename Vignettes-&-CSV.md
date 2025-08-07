@@ -10,7 +10,7 @@ The particles_statistics.csv file is created for each image (both in the single 
 Vignettes are optionally (for the single image processing mode) or automatically (for the batch processing mode) saved for each extracted particles. In addition to that, two graphs (one with the particle size distribution in relative volume concentration and particle count; one with the mean shape indicators) are created.
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/d1dd74fd-48a4-4193-b514-79e2efde0d9c" height="150"> <img src="https://github.com/user-attachments/assets/20c93b11-9b5f-4fb6-86f7-dcada36d9383" height="150"> <img src="https://github.com/user-attachments/assets/ebc73f26-41cc-4805-acb0-ae8102272700" height="150">
+  <img src="https://github.com/user-attachments/assets/d1dd74fd-48a4-4193-b514-79e2efde0d9c" height="200"> <img src="https://github.com/user-attachments/assets/20c93b11-9b5f-4fb6-86f7-dcada36d9383" height="200"> <img src="https://github.com/user-attachments/assets/ebc73f26-41cc-4805-acb0-ae8102272700" height="200">
 
   *Examples of generated vignettes.*
 </div>
