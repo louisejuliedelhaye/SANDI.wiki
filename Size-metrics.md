@@ -19,5 +19,5 @@ The size measurements that are automatically computed after particle extraction 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/b6b4573c-5106-404a-a427-2ea41cfe1937">
 
-  *Representation of some of the size measurements.*
+  *Representation of some of the size measurements. (Equivalent spherical diameter should be replaced by "equivalent circular diameter")*
 </div>
